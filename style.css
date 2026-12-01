@@ -1,0 +1,139 @@
+/* TAG SELECTOR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EFF6FF;
+    color: #243B5A;
+}
+
+/* HEADER */
+header {
+    background-color: #164B8C;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(120deg, #102C57, #2878C7, #6AADEB);
+    box-shadow: 0 4px 15px rgba(16, 44, 87, 0.2);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 15px;
+    background-color: #286FBD;
+    background: linear-gradient(90deg, #164B8C, #3984D6);
+}
+
+.navbar a {
+    color: #BDE0FF;
+    text-decoration: underline;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* ID SELECTOR */
+#beranda {
+    background-color: #EAF3FF;
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #DCEBFF, #FFFFFF);
+    border-bottom: 3px solid #B8D7FA;
+}
+
+#beranda h2 {
+    color: #164B8C;
+    margin-bottom: 10px;
+}
+
+#beranda img {
+    margin-top: 15px;
+    border-radius: 50%;
+}
+
+/* SECTION */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #164B8C;
+}
+
+/* CLASS SELECTOR */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 10px;
+    border: 1px solid #A9CEF5;
+    border-radius: 15px;
+    width: 250px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-shadow: 0 5px 15px rgba(40, 111, 189, 0.15);
+    background: linear-gradient(145deg, #FFFFFF, #F0F7FF);
+    transition: 0.3s
+}
+
+.card p {
+    text-align: left;
+    line-height: 1.5;
+    word-spacing: normal;
+}
+
+.card h3 {
+    color: #2878C7;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* KONTAK */
+#kontak {
+    background-color: #DCEBFF;
+    background: linear-gradient(135deg, #DCEBFF, #EFF6FF);
+}
+
+/* FOOTER */
+footer {
+    background-color: #164B8C;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(90deg, #102C57, #2878C7);
+    box-shadow: 0 -3px 12px rgba(16, 44, 87, 0.15);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(40, 111, 189, 0.25);
+    border-color: #3984D6;
+}
